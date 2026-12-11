@@ -1,4 +1,7 @@
 # Healthcheck com código de saída
+
+[← Todos os exercícios](../../README.md)
+
 Complete `healthcheck.py` para receber uma URL e sair com:
 `0` se responder 200 em até 2 s; `1` se responder outro status; `2` se não conectar ou estourar o tempo.
 Só biblioteca padrão. Valide: `python check.py`.

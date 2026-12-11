@@ -1,4 +1,7 @@
 # Desfazer uma mudança já compartilhada
+
+[← Todos os exercícios](../../README.md)
+
 `python setup.py` cria o repositório `work/`. O último commit quebrou `config.txt` (porta errada) e já foi "enviado".
 Corrija **sem reescrever o histórico**. Valide: `python check.py`. Limpeza: apague `work/`.
 
