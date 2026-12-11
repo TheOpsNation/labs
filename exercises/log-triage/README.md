@@ -1,4 +1,7 @@
 # Encontrar a rota que mais falha
+
+[← Todos os exercícios](../../README.md)
+
 Em `access.log` cada linha é `ip metodo rota status`. Descubra a rota com mais respostas 5xx.
 Use o que quiser (shell ou Python). Valide: `python check.py /rota`.
 
