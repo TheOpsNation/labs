@@ -1,0 +1,14 @@
+{
+ "id": "git-revert",
+ "title": "Desfazer uma mudança já compartilhada",
+ "area": "git",
+ "level": "iniciante",
+ "status": "rascunho",
+ "minutes": 20,
+ "requires": [
+  "python3",
+  "git"
+ ],
+ "check": "check.py",
+ "skills": []
+}

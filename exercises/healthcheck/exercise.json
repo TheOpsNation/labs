@@ -1,0 +1,13 @@
+{
+ "id": "healthcheck",
+ "title": "Healthcheck com código de saída",
+ "area": "programacao",
+ "level": "intermediario",
+ "status": "rascunho",
+ "minutes": 45,
+ "requires": [
+  "python3"
+ ],
+ "check": "check.py",
+ "skills": []
+}
