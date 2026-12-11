@@ -1,0 +1,13 @@
+{
+ "id": "log-triage",
+ "title": "Encontrar a rota que mais falha",
+ "area": "linux",
+ "level": "iniciante",
+ "status": "rascunho",
+ "minutes": 20,
+ "requires": [
+  "python3"
+ ],
+ "check": "check.py",
+ "skills": []
+}
